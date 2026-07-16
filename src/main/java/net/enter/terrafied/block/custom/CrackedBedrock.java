@@ -24,7 +24,7 @@ public class CrackedBedrock extends Block {
     public void animateTick(BlockState pState, Level pLevel, BlockPos pPos, RandomSource pRandom) {
         super.animateTick(pState, pLevel, pPos, pRandom);
 
-        if (pRandom.nextFloat() < 0.6f){
+        if (pRandom.nextFloat() < 0.8f){
             double x = pPos.getX() + 0.5 + (pRandom.nextDouble() - 0.5);
             double y = pPos.getY() + 1.0 + (pRandom.nextDouble() * 2.0);
             double z = pPos.getZ() + 0.5 + (pRandom.nextDouble() - 0.5);

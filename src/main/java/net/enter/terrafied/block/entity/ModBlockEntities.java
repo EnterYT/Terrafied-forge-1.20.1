@@ -18,6 +18,7 @@ public class ModBlockEntities {
                             ModBlocks.THERMAL_SHOCK_BLASTER.get()).build(null));
 
 
+
     public static void register(IEventBus eventBus) {
         BLOCK_ENTITIES.register(eventBus);
     }
